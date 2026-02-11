@@ -1,0 +1,14 @@
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.AssemblyInfoInputs.cache
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.AssemblyInfo.cs
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.csproj.CoreCompileInputs.cache
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\bin\Debug\net8.0\Comunidad.exe
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\bin\Debug\net8.0\Comunidad.deps.json
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\bin\Debug\net8.0\Comunidad.runtimeconfig.json
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\bin\Debug\net8.0\Comunidad.dll
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\bin\Debug\net8.0\Comunidad.pdb
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.dll
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\refint\Comunidad.dll
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.pdb
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\Comunidad.genruntimeconfig.cache
+C:\Users\jose}\Desktop\PROYECTO\Comunidad\Comunidad\obj\Debug\net8.0\ref\Comunidad.dll
